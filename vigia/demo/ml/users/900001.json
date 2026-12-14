@@ -1,0 +1,40 @@
+{
+  "id": 900001,
+  "nickname": "SERRACLARA_OFICIAL",
+  "registration_date": "2019-05-14T10:02:11.000-04:00",
+  "country_id": "BR",
+  "address": {
+    "city": "São Paulo",
+    "state": "BR-SP"
+  },
+  "user_type": "brand",
+  "tags": [
+    "normal",
+    "brand"
+  ],
+  "logo": null,
+  "points": 1200,
+  "site_id": "MLB",
+  "permalink": "http://perfil.mercadolivre.com.br/SERRACLARA_OFICIAL",
+  "seller_reputation": {
+    "level_id": "5_green",
+    "power_seller_status": "platinum",
+    "transactions": {
+      "period": "historic",
+      "total": 12450,
+      "completed": 12000,
+      "canceled": 450,
+      "ratings": {
+        "positive": 0.97,
+        "negative": 0.02,
+        "neutral": 0.01
+      }
+    }
+  },
+  "buyer_reputation": {
+    "tags": []
+  },
+  "status": {
+    "site_status": "active"
+  }
+}

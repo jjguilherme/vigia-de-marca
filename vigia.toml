@@ -1,0 +1,28 @@
+# Limiares do Vigia de Marca. Chaves ausentes usam o padrão do código.
+
+[regras]
+tolerancia = 0.05          # abaixo_da_referencia: preço < referência × (1 − tolerância)
+fator_suspeita = 0.60      # suspeita: preço < referência × fator E ao menos um sinal extra
+niveis_baixos = ["1_red", "2_orange"]
+min_vendas = 10            # "poucas vendas": vendidos (ou transações concluídas do vendedor) < min_vendas
+fator_preco_extremo = 0.30 # suspeita mesmo sem sinal extra: preço < referência × fator (0 < fator < fator_suspeita)
+# Palavra ou expressão inteira, sem acento nem caixa; sem stemming (plurais e femininos entram na lista).
+# Lista vazia desliga a regra termo_suspeito.
+termos_suspeitos = ["similar", "réplica", "primeira linha", "inspirado"]
+usar_referencia_estimada = true  # sem preço no CSV: menor preço da loja oficial da marca, senão mediana dos autorizados
+min_amostra_mediana = 2    # mínimo de anúncios de autorizados para usar a mediana
+
+[relevancia]
+min_fracao_termos = 0.6
+stopwords = ["a", "o", "as", "os", "e", "de", "da", "do", "das", "dos", "com", "sem", "para", "em", "no", "na", "por", "un", "und"]
+
+[coleta]
+pausa_s = 0.25
+max_tentativas = 4
+timeout_s = 15
+max_anuncios_por_produto = 200
+max_produtos_catalogo_por_termo = 3
+usar_busca_publica = true
+
+[armazenamento]
+banco = "dados/vigia.db"

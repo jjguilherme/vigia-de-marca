@@ -1,0 +1,39 @@
+{
+  "id": 900005,
+  "nickname": "PROMO_IMPORTS",
+  "registration_date": "2026-06-03T11:20:05.000-04:00",
+  "country_id": "BR",
+  "address": {
+    "city": "Ciudad del Este",
+    "state": "BR-PR"
+  },
+  "user_type": "normal",
+  "tags": [
+    "normal"
+  ],
+  "logo": null,
+  "points": 0,
+  "site_id": "MLB",
+  "permalink": "http://perfil.mercadolivre.com.br/PROMO_IMPORTS",
+  "seller_reputation": {
+    "level_id": "2_orange",
+    "power_seller_status": null,
+    "transactions": {
+      "period": "historic",
+      "total": 7,
+      "completed": 3,
+      "canceled": 4,
+      "ratings": {
+        "positive": 0.34,
+        "negative": 0.66,
+        "neutral": 0
+      }
+    }
+  },
+  "buyer_reputation": {
+    "tags": []
+  },
+  "status": {
+    "site_status": "active"
+  }
+}

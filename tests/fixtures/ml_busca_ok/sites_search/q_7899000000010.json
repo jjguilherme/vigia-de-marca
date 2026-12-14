@@ -1,0 +1,29 @@
+{
+  "site_id": "MLB",
+  "query": "7899000000010",
+  "paging": {
+    "total": 2,
+    "offset": 0,
+    "limit": 50
+  },
+  "results": [
+    {
+      "id": "MLB5000000102",
+      "title": "Shampoo Serra Clara Camomila 300ml Original",
+      "price": 37.91,
+      "seller": {
+        "id": 900002
+      },
+      "catalog_product_id": "MLB90000001"
+    },
+    {
+      "id": "MLB5000000701",
+      "title": "Shampoo Serra Clara Camomila 300ml Fora do Catalogo",
+      "price": 21.0,
+      "seller": {
+        "id": 900002
+      },
+      "catalog_product_id": null
+    }
+  ]
+}

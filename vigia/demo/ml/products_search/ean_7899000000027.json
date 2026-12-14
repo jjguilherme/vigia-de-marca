@@ -1,0 +1,53 @@
+{
+  "keywords": "7899000000027",
+  "domain_facet": null,
+  "paging": {
+    "total": 1,
+    "limit": 10,
+    "offset": 0
+  },
+  "results": [
+    {
+      "id": "MLB90000002",
+      "catalog_product_id": "MLB90000002",
+      "date_created": "2026-03-02T14:10:22Z",
+      "status": "active",
+      "domain_id": "MLB-HAIR_SHAMPOOS_AND_CONDITIONERS",
+      "settings": {
+        "listing_strategy": "catalog_required",
+        "exclusive": false
+      },
+      "name": "Condicionador Serra Clara Camomila 300 mL",
+      "main_features": [],
+      "attributes": [
+        {
+          "id": "BRAND",
+          "name": "Marca",
+          "value_id": null,
+          "value_name": "Serra Clara"
+        },
+        {
+          "id": "GTIN",
+          "name": "Código universal de produto",
+          "value_id": null,
+          "value_name": "7899000000027"
+        }
+      ],
+      "pictures": [
+        {
+          "id": "990000002-MLA0000000000_032026",
+          "url": "https://http2.mlstatic.com/D_NQ_NP_990000002-F.jpg"
+        }
+      ],
+      "parent_id": null,
+      "children_ids": [],
+      "quality_type": "COMPLETE",
+      "priority": "MEDIUM",
+      "site_id": "MLB",
+      "type": "PRODUCT",
+      "description": ""
+    }
+  ],
+  "used_attributes": [],
+  "query_type": "PRODUCT_IDENTIFIER"
+}

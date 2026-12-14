@@ -1,0 +1,15 @@
+{
+  "id": 900001,
+  "nickname": "SERRACLARA_OFICIAL",
+  "seller_reputation": {
+    "level_id": "5_green",
+    "power_seller_status": "gold",
+    "transactions": {
+      "total": 100,
+      "completed": 90,
+      "ratings": {
+        "negative": 0.01
+      }
+    }
+  }
+}

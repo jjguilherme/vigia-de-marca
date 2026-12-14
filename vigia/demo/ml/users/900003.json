@@ -1,0 +1,39 @@
+{
+  "id": 900003,
+  "nickname": "MEGA_OFERTAS_BR",
+  "registration_date": "2021-11-20T16:45:12.000-04:00",
+  "country_id": "BR",
+  "address": {
+    "city": "Guarulhos",
+    "state": "BR-SP"
+  },
+  "user_type": "normal",
+  "tags": [
+    "normal"
+  ],
+  "logo": null,
+  "points": 80,
+  "site_id": "MLB",
+  "permalink": "http://perfil.mercadolivre.com.br/MEGA_OFERTAS_BR",
+  "seller_reputation": {
+    "level_id": "4_light_green",
+    "power_seller_status": "silver",
+    "transactions": {
+      "period": "historic",
+      "total": 860,
+      "completed": 800,
+      "canceled": 60,
+      "ratings": {
+        "positive": 0.9,
+        "negative": 0.06,
+        "neutral": 0.04
+      }
+    }
+  },
+  "buyer_reputation": {
+    "tags": []
+  },
+  "status": {
+    "site_status": "active"
+  }
+}

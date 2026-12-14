@@ -1,0 +1,39 @@
+{
+  "id": 900004,
+  "nickname": "LOJA_NOVA_2026",
+  "registration_date": "2026-11-28T21:13:40.000-04:00",
+  "country_id": "BR",
+  "address": {
+    "city": "Curitiba",
+    "state": "BR-PR"
+  },
+  "user_type": "normal",
+  "tags": [
+    "normal"
+  ],
+  "logo": null,
+  "points": 0,
+  "site_id": "MLB",
+  "permalink": "http://perfil.mercadolivre.com.br/LOJA_NOVA_2026",
+  "seller_reputation": {
+    "level_id": null,
+    "power_seller_status": null,
+    "transactions": {
+      "period": "historic",
+      "total": 0,
+      "completed": 0,
+      "canceled": 0,
+      "ratings": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0
+      }
+    }
+  },
+  "buyer_reputation": {
+    "tags": []
+  },
+  "status": {
+    "site_status": "active"
+  }
+}

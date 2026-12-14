@@ -1,0 +1,13 @@
+{
+  "paging": {
+    "total": 1,
+    "offset": 0,
+    "limit": 10
+  },
+  "results": [
+    {
+      "id": "MLB90000001",
+      "name": "Shampoo Serra Clara Camomila 300 mL"
+    }
+  ]
+}

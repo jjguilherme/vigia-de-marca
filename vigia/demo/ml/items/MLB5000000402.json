@@ -1,0 +1,132 @@
+{
+  "id": "MLB5000000402",
+  "site_id": "MLB",
+  "title": "Máscara Capilar Serra Clara Argan 250g",
+  "seller_id": 900001,
+  "category_id": "MLB1263",
+  "official_store_id": 4999,
+  "price": 59.9,
+  "base_price": 59.9,
+  "original_price": null,
+  "currency_id": "BRL",
+  "initial_quantity": 50,
+  "sale_terms": [],
+  "buying_mode": "buy_it_now",
+  "listing_type_id": "gold_pro",
+  "condition": "new",
+  "permalink": "https://produto.mercadolivre.com.br/MLB-5000000402-mascara-capilar-serra-clara-argan-250g-_JM",
+  "thumbnail_id": "75000000402-MLB0000000000_112026",
+  "thumbnail": "http://http2.mlstatic.com/D_75000000402-I.jpg",
+  "pictures": [
+    {
+      "id": "75000000402-MLB0000000000_112026",
+      "url": "http://http2.mlstatic.com/D_75000000402-O.jpg",
+      "secure_url": "https://http2.mlstatic.com/D_75000000402-O.jpg",
+      "size": "500x500",
+      "max_size": "1200x1200",
+      "quality": ""
+    }
+  ],
+  "video_id": null,
+  "descriptions": [],
+  "accepts_mercadopago": true,
+  "non_mercado_pago_payment_methods": [],
+  "shipping": {
+    "mode": "me2",
+    "methods": [],
+    "tags": [
+      "fulfillment"
+    ],
+    "dimensions": null,
+    "local_pick_up": false,
+    "free_shipping": true,
+    "logistic_type": "fulfillment",
+    "store_pick_up": false
+  },
+  "international_delivery_mode": "none",
+  "seller_address": {
+    "city": {
+      "id": null,
+      "name": "São Paulo"
+    },
+    "state": {
+      "id": "BR-SP",
+      "name": "São Paulo"
+    },
+    "country": {
+      "id": "BR",
+      "name": "Brasil"
+    },
+    "search_location": {},
+    "id": null
+  },
+  "seller_contact": null,
+  "location": {},
+  "coverage_areas": [],
+  "attributes": [
+    {
+      "id": "BRAND",
+      "name": "Marca",
+      "value_id": null,
+      "value_name": "Serra Clara",
+      "values": [
+        {
+          "id": null,
+          "name": "Serra Clara",
+          "struct": null
+        }
+      ],
+      "value_type": "string"
+    },
+    {
+      "id": "GTIN",
+      "name": "Código universal de produto",
+      "value_id": null,
+      "value_name": "7899000000041",
+      "values": [
+        {
+          "id": null,
+          "name": "7899000000041",
+          "struct": null
+        }
+      ],
+      "value_type": "string"
+    },
+    {
+      "id": "ITEM_CONDITION",
+      "name": "Condição do item",
+      "value_id": "2230284",
+      "value_name": "Novo",
+      "values": [
+        {
+          "id": "2230284",
+          "name": "Novo",
+          "struct": null
+        }
+      ],
+      "value_type": "list"
+    }
+  ],
+  "listing_source": "",
+  "variations": [],
+  "status": "active",
+  "sub_status": [],
+  "tags": [
+    "good_quality_picture",
+    "immediate_payment",
+    "cart_eligible"
+  ],
+  "warranty": "Garantia do vendedor: 30 dias",
+  "catalog_product_id": "MLB90000004",
+  "domain_id": "MLB-HAIR_SHAMPOOS_AND_CONDITIONERS",
+  "parent_item_id": null,
+  "deal_ids": [],
+  "automatic_relist": false,
+  "date_created": "2026-10-05T13:22:41.000Z",
+  "last_updated": "2026-12-10T08:15:03.000Z",
+  "health": null,
+  "catalog_listing": true,
+  "channels": [
+    "marketplace"
+  ]
+}

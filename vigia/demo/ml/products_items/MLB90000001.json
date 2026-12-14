@@ -1,0 +1,184 @@
+{
+  "paging": {
+    "total": 5,
+    "offset": 0,
+    "limit": 50
+  },
+  "results": [
+    {
+      "item_id": "MLB5000000101",
+      "category_id": "MLB1263",
+      "price": 39.9,
+      "original_price": null,
+      "currency_id": "BRL",
+      "sale_terms": [],
+      "official_store_id": 4999,
+      "listing_type_id": "gold_pro",
+      "seller_id": 900001,
+      "warranty": "Garantia do vendedor: 30 dias",
+      "condition": "new",
+      "shipping": {
+        "free_shipping": true,
+        "mode": "me2",
+        "tags": [],
+        "logistic_type": "fulfillment"
+      },
+      "seller_address": {
+        "city": {
+          "name": "São Paulo"
+        },
+        "state": {
+          "id": "BR-SP",
+          "name": "São Paulo"
+        }
+      },
+      "tags": [
+        "good_quality_picture",
+        "immediate_payment",
+        "cart_eligible"
+      ],
+      "international_delivery_mode": "none",
+      "inventory_id": null
+    },
+    {
+      "item_id": "MLB5000000102",
+      "category_id": "MLB1263",
+      "price": 37.91,
+      "original_price": 39.9,
+      "currency_id": "BRL",
+      "sale_terms": [],
+      "official_store_id": null,
+      "listing_type_id": "gold_pro",
+      "seller_id": 900002,
+      "warranty": "Garantia do vendedor: 30 dias",
+      "condition": "new",
+      "shipping": {
+        "free_shipping": true,
+        "mode": "me2",
+        "tags": [],
+        "logistic_type": "fulfillment"
+      },
+      "seller_address": {
+        "city": {
+          "name": "Belo Horizonte"
+        },
+        "state": {
+          "id": "BR-MG",
+          "name": "Minas Gerais"
+        }
+      },
+      "tags": [
+        "good_quality_picture",
+        "immediate_payment",
+        "cart_eligible"
+      ],
+      "international_delivery_mode": "none",
+      "inventory_id": null
+    },
+    {
+      "item_id": "MLB5000000103",
+      "category_id": "MLB1263",
+      "price": 34.9,
+      "original_price": null,
+      "currency_id": "BRL",
+      "sale_terms": [],
+      "official_store_id": null,
+      "listing_type_id": "gold_special",
+      "seller_id": 900003,
+      "warranty": "Garantia do vendedor: 30 dias",
+      "condition": "new",
+      "shipping": {
+        "free_shipping": false,
+        "mode": "me2",
+        "tags": [],
+        "logistic_type": "cross_docking"
+      },
+      "seller_address": {
+        "city": {
+          "name": "Guarulhos"
+        },
+        "state": {
+          "id": "BR-SP",
+          "name": "São Paulo"
+        }
+      },
+      "tags": [
+        "good_quality_picture",
+        "immediate_payment",
+        "cart_eligible"
+      ],
+      "international_delivery_mode": "none",
+      "inventory_id": null
+    },
+    {
+      "item_id": "MLB5000000104",
+      "category_id": "MLB1263",
+      "price": 19.9,
+      "original_price": null,
+      "currency_id": "BRL",
+      "sale_terms": [],
+      "official_store_id": null,
+      "listing_type_id": "gold_special",
+      "seller_id": 900004,
+      "warranty": "Garantia do vendedor: 30 dias",
+      "condition": "new",
+      "shipping": {
+        "free_shipping": false,
+        "mode": "me2",
+        "tags": [],
+        "logistic_type": "cross_docking"
+      },
+      "seller_address": {
+        "city": {
+          "name": "Curitiba"
+        },
+        "state": {
+          "id": "BR-PR",
+          "name": "Paraná"
+        }
+      },
+      "tags": [
+        "good_quality_picture",
+        "immediate_payment",
+        "cart_eligible"
+      ],
+      "international_delivery_mode": "none",
+      "inventory_id": null
+    },
+    {
+      "item_id": "MLB5000000106",
+      "category_id": "MLB1263",
+      "price": 15.0,
+      "original_price": null,
+      "currency_id": "BRL",
+      "sale_terms": [],
+      "official_store_id": null,
+      "listing_type_id": "gold_special",
+      "seller_id": 900005,
+      "warranty": "Garantia do vendedor: 30 dias",
+      "condition": "new",
+      "shipping": {
+        "free_shipping": false,
+        "mode": "me2",
+        "tags": [],
+        "logistic_type": "cross_docking"
+      },
+      "seller_address": {
+        "city": {
+          "name": "Ciudad del Este"
+        },
+        "state": {
+          "id": "BR-PR",
+          "name": "Paraná"
+        }
+      },
+      "tags": [
+        "good_quality_picture",
+        "immediate_payment",
+        "cart_eligible"
+      ],
+      "international_delivery_mode": "none",
+      "inventory_id": null
+    }
+  ]
+}

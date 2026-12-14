@@ -1,0 +1,39 @@
+{
+  "id": 900002,
+  "nickname": "BELEZA_DISTRIBUIDORA",
+  "registration_date": "2017-08-01T09:30:00.000-04:00",
+  "country_id": "BR",
+  "address": {
+    "city": "Belo Horizonte",
+    "state": "BR-MG"
+  },
+  "user_type": "normal",
+  "tags": [
+    "normal"
+  ],
+  "logo": null,
+  "points": 418,
+  "site_id": "MLB",
+  "permalink": "http://perfil.mercadolivre.com.br/BELEZA_DISTRIBUIDORA",
+  "seller_reputation": {
+    "level_id": "5_green",
+    "power_seller_status": "gold",
+    "transactions": {
+      "period": "historic",
+      "total": 4310,
+      "completed": 4180,
+      "canceled": 130,
+      "ratings": {
+        "positive": 0.95,
+        "negative": 0.03,
+        "neutral": 0.02
+      }
+    }
+  },
+  "buyer_reputation": {
+    "tags": []
+  },
+  "status": {
+    "site_status": "active"
+  }
+}
