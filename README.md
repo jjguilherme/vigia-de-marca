@@ -121,7 +121,7 @@ python -m vigia levantar --produtos dados/marca.csv --autorizados dados/autoriza
 
 ## Contato
 
-Guilherme de Souza: [seu e-mail aqui]
+Guilherme de Souza: <joaooguilherme.dev@gmail.com>
 
 ---
 
